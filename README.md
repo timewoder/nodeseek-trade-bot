@@ -4,6 +4,8 @@
 
 把 [NodeSeek 公开 RSS](https://rss.nodeseek.com/) 中的交易区新帖发到一个或多个 Telegram 频道、群组。默认每 **5 秒**检查一次，无关键词过滤。运行中可以修改间隔、收件群组和机器人 Token。
 
+> 本项目的灵感来源于现有的 Telegram 交易信息推送频道，代码独立实现，仅供学习与交流。代码的使用和分发以 [MIT 许可证](LICENSE) 为准，允许商用。
+
 - 只读公开 RSS，无需 NodeSeek 账号、Cookie、域名或入站端口。
 - 按目标和帖子 ID 独立去重。SQLite 保存进度和待发消息，重启后继续。
 - 使用 Python 标准库。支持 Docker Compose 后台运行，也可以在终端直接运行。

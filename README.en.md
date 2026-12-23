@@ -4,6 +4,8 @@
 
 Send new trade posts from the [public NodeSeek RSS feed](https://rss.nodeseek.com/) to one or more Telegram channels or groups. The bot checks every **5 seconds** by default, with no keyword filter. Change the interval, destinations or bot token while the worker runs.
 
+> Existing Telegram channels that share trade alerts inspired this project. The code was written independently and is shared for learning and discussion. The [MIT License](LICENSE) governs use and distribution, including commercial use.
+
 - Reads public RSS. No NodeSeek account, cookies, domain or inbound port required.
 - Tracks each post ID separately for each destination. SQLite keeps pending messages and delivery history across restarts.
 - Uses the Python standard library. Run in the background with Docker Compose or in a terminal with Python.
