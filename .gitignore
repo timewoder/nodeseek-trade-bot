@@ -1,0 +1,15 @@
+data/
+settings.json
+*.sqlite*
+*.db
+*.db-*
+*.log
+.env*
+*.bak
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.idea/
+.vscode/

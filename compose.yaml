@@ -1,0 +1,24 @@
+services:
+  bot:
+    image: python:3.12-slim
+    user: "${BOT_USER:-0:0}"
+    working_dir: /app
+    entrypoint: ["python", "-B", "-u", "bot.py"]
+    command: ["run"]
+    restart: unless-stopped
+    stop_grace_period: 40s
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      PYTHONUTF8: "1"
+    volumes:
+      - ./bot.py:/app/bot.py:ro
+      - ./nodeseek.py:/app/nodeseek.py:ro
+      - ./delivery.py:/app/delivery.py:ro
+      - ./data:/app/data:rw
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"
